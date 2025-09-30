@@ -1,0 +1,154 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    
+}
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    color: #333;
+    background-color: #F7F7F7; /* Fondo blanco roto */
+    background: url(img/fondo.jpg);
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    color: #333;
+    background-color: #F7F7F7; /* Fondo blanco roto */
+}
+/* Contenedor */
+.contenedor{
+    background-color: rgb(245, 245, 245);
+    padding-bottom: 10px;   
+}
+/* Header -Menu */
+.header{
+    padding-top: 10px;
+    width: 90%;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+/* Logo */
+.logo{
+    font-weight: 900;
+    font-size: 20px;
+}
+.logo span{
+    color: rgb(255, 0, 0);
+}
+.menu ul{
+    list-style: none;
+    margin: 0%;
+    padding: 0;
+}
+.item{
+    float: left;
+    
+}
+.menu a{
+    color: rgb(0, 0, 0);
+    padding: 12px 22px;
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    text-decoration:none ;
+}
+.desple{
+    display: none;
+}
+.item:hover .desple{
+    display: block;
+}
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 150px;
+}
+.container1 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 150px;
+    font-size: 25px;
+    color: black;
+}
+h2 {
+    color: #ffffff; /* Rojo Japonés (Crimson) */
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 300; /* Tipografía ligera */
+    border-bottom: 1px solid rgba(179, 27, 27, 0.1);
+    padding-bottom: 10px;
+}
+
+/* --- ESTILOS DEL ENCABEZADO (HERO) --- */
+.hero {
+    background-color: #ff0000c9; /* Gris Oscuro/Azul */
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    border-bottom: none;
+}
+
+.hero p {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+/* --- ESTILOS DE SECCIONES GENERALES --- */
+.section {
+    padding: 70px 0;
+}
+
+.content-box {
+    background-color: rgba(255, 255, 255, 0.979);
+    padding: 18%;
+    border-radius: 30px;
+    box-shadow: 0 6px 15px rgb(255, 0, 0); /* Sombra sutil */
+    height:290px
+}
+/* Header -Menu */
+.header1{
+    padding-top: 10px;
+    width: 90%;
+    margin-inline: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.Servicios ul{
+    list-style: none;
+    margin: 0%;
+    padding: 0;
+}
+.item{
+    float: left;
+    
+}
+.Servicios a{
+    color: rgb(0, 0, 0);
+    padding: 12px 22px;
+    display: block;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    text-decoration:none ;
+    justify-content: space-evenly;
+}
+footer {
+    color: #000000;
+    padding: 25px 0;
+    text-align: center;
+    font-size: 0.85em;
+    display: grid;
+}

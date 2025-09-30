@@ -1,0 +1,200 @@
+/* --- RESET BÁSICO Y TIPOGRAFÍA --- */
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.7;
+    color: #333;
+    background-color: #ffffff; /* Fondo blanco roto */
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+h1, h2, h3 {
+    color: #B31B1B; /* Rojo Japonés (Crimson) */
+    text-align: center;
+    margin-bottom: 25px;
+    font-weight: 300; /* Tipografía ligera */
+    border-bottom: 1px solid rgba(179, 27, 27, 0.1);
+    padding-bottom: 10px;
+}
+
+/* --- ESTILOS DEL ENCABEZADO (HERO) --- */
+.hero {
+    background-color: #2C3E50; /* Gris Oscuro/Azul */
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 2.8em;
+    margin-bottom: 15px;
+    border-bottom: none;
+}
+
+.hero p {
+    font-size: 1.2em;
+    font-style: italic;
+}
+
+/* --- ESTILOS DE SECCIONES GENERALES --- */
+.section {
+    padding: 70px 0;
+}
+
+.content-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 4px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08); /* Sombra sutil */
+}
+
+.mision-vision h2 {
+    color: #2C3E50;
+}
+
+/* --- LISTA DE VALORES (Pilares) --- */
+.values-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.values-list li {
+    background-color: #F7F7F7;
+    padding: 15px 20px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-weight: bold;
+    color: #B31B1B;
+    flex-basis: calc(33% - 20px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* --- ESTILOS DEL EQUIPO --- */
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    text-align: center;
+    margin-top: 40px;
+}
+
+.team-member {
+    flex: 1 1 300px; 
+    max-width: 400px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 4px;
+    border-left: 5px solid #B31B1B; /* Detalle de color */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.team-member h4 {
+    color: #2C3E50;
+    margin-bottom: 5px;
+    border-bottom: none;
+}
+
+.team-member .role {
+    color: #B31B1B;
+    font-style: italic;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* --- LLAMADA A LA ACCIÓN (CTA) --- */
+.call-to-action {
+    background-color: #B31B1B; /* Rojo Japonés */
+    color: white;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.call-to-action h2 {
+    color: white;
+    margin-bottom: 15px;
+    border-bottom: none;
+}
+
+.call-to-action p {
+    margin-bottom: 30px;
+}
+
+.button {
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: all 0.3s;
+    margin: 0 10px;
+    display: inline-block;
+    letter-spacing: 1px;
+}
+
+.button.primary {
+    background-color: white;
+    color: #B31B1B;
+}
+
+.button.primary:hover {
+    background-color: #F7F7F7;
+    color: #8C1515;
+}
+
+.button.secondary {
+    background-color: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.button.secondary:hover {
+    background-color: white;
+    color: #B31B1B;
+}
+
+/* --- ESTILOS DEL FOOTER --- */
+footer {
+    background-color: #2C3E50;
+    color: #bbb;
+    padding: 25px 0;
+    text-align: center;
+    font-size: 0.85em;
+}
+
+/* --- MEDIA QUERIES PARA RESPONSIVE (Móviles) --- */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2em;
+    }
+    
+    .team-grid, .values-list {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .values-list li, .team-member {
+        flex-basis: 100%;
+        width: 100%;
+    }
+    
+    .button {
+        display: block;
+        margin: 10px 0;
+    }
+}
